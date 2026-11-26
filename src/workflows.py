@@ -25,7 +25,7 @@ async def single(llm: LLM, ctx: Context) -> AsyncIterator[str]:
 
 
 async def tool_loop(
-    llm: LLM, ctx: Context, max_iterations: int = 2
+    llm: LLM, ctx: Context, max_iterations: int = 20
 ) -> AsyncIterator[str]:
     compress_target = ctx.last.content
 
