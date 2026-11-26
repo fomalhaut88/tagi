@@ -120,7 +120,7 @@ async def process(bot: ExtBot, chat: Chat, message: TelegramMessage):
 
 
 def check_token(text: str) -> bool:
-    return settings.APP_KEY in text
+    return settings.app_key in text
 
 
 async def extract_image_base64(bot: ExtBot, message: TelegramMessage) -> str:

@@ -59,27 +59,3 @@ class Settings(BaseSettings):
 
 
 settings = Settings()
-
-
-# Для обратной совместимости с остальным кодом проекта,
-# где используются константы заглавными буквами:
-# LOG_LEVEL = settings.log_level
-# DB_PATH = settings.db_path
-# APP_KEY = settings.app_key
-# TELEGRAM_BOT_TOKEN = settings.telegram_bot_token
-# TELEGRAM_CONCURRENT_UPDATES = settings.telegram_concurrent_updates
-# OLLAMA_ROOT = settings.ollama_root
-# OLLAMA_KEY = settings.ollama_key
-# OLLAMA_MODEL = settings.ollama_model
-# OLLAMA_THINK = settings.ollama_think
-# OLLAMA_SEED = settings.ollama_seed
-# OLLAMA_TEMPERATURE = settings.ollama_temperature
-# OLLAMA_WORKERS = settings.ollama_workers
-# OLLAMA_CONTEXT_LENGTH = settings.ollama_context_length
-# SEARXNG_ROOT = settings.searxng_root
-# WEB_FETCH_TIMEOUT = settings.web_fetch_timeout
-# WEB_SEARCH_TIMEOUT = settings.web_search_timeout
-# LLM_TIMEOUT = settings.llm_timeout
-# COMPRESS_INTERVAL = settings.compress_interval
-# COMPRESS_RATE = settings.compress_rate
-# TOOL_COMPRESS_MAX = settings.tool_compress_max
