@@ -1,6 +1,9 @@
 import asyncio
 
-from ollama import AsyncClient, Message as OllamaMessage, Tool as OllamaTool
+from ollama import (
+    AsyncClient, Message as OllamaMessage, Tool as OllamaTool,
+    Options as OllamaOptions
+)
 
 from .settings import settings
 from .templates import compress_tpl
@@ -48,7 +51,11 @@ class LLM:
                 think=think,
                 tools=tools,
                 # format=
-                # options=
+                options=OllamaOptions(
+                    num_ctx=settings.ollama_context_length,
+                    seed=settings.ollama_seed,
+                    temperature=settings.ollama_temperature,
+                ),
             )
             return resp.message
 

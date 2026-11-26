@@ -31,7 +31,6 @@ docker run \
     -e "OLLAMA_THINK=1" \
     -e "OLLAMA_TEMPERATURE=0.5" \
     -e "OLLAMA_WORKERS=1" \
-    -e "OLLAMA_CONTEXT_LENGTH=16384" \
     -e "SEARXNG_ROOT=http://localhost:3081" \
     -d tagi
 ```
